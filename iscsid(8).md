@@ -1,6 +1,6 @@
 ------------------------------------------------------------------------
 
-ISCSID(8) BSD System Manager’s Manual ISCSID(8)
+ISCSID(8) BSD System Manager’s Manual
 
 **NAME**
 
@@ -8,7 +8,7 @@ ISCSID(8) BSD System Manager’s Manual ISCSID(8)
 
 **DESCRIPTION**
 
-The **iscsid** is a user-space daemon that handles iSCSI session management functions, including login, logout and target discovery. The iscsictl(8) command-line utility provides users with access to daemon functions.
+**iscsid** is a user-space daemon that handles iSCSI session management functions, including login, logout and target discovery. The [iscsictl(8)](iscsictl(8)) command-line utility provides users with access to daemon functions.
 
 **FILES**
 
@@ -18,7 +18,7 @@ This file contains configuration information that is used by launchctl(1) to loa
 
 **SEE ALSO**
 
-iscsictl(8)
+[iscsictl(8)](iscsictl(8))
 
 **AUTHORS**
 
