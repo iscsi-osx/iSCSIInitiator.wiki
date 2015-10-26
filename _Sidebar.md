@@ -20,7 +20,7 @@
 
 **Troubleshooting**
 * [[Understanding message logs]]
-* [[NAS compatibility list]]
+* [[Compatibility list]]
 
 **Implementation**
 * [[Kernel extension]]
