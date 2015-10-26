@@ -11,7 +11,9 @@
 
 * [[Initiator configuration]]
 * [[Target discovery]]
-* [[Login, logout and disk access]]
+* [[Login and Disk Access]]
+* [[Target Configuration]]
+* [[Authentication]]
 * [[Removing targets]]
 
 **Man pages**
@@ -26,4 +28,3 @@
 * [[Kernel extension]]
 * [[Launch Daemon]]
 * [[User interface]]
-
