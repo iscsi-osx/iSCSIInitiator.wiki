@@ -10,8 +10,9 @@ The `iqn` literal specifies that the identifier is an iSCSI Qualified Name, whil
 
 Targets and initiators also utilize user-friendly aliases for local identification. When a session is established, a target may provide its alias to the initiator and vice-versa.
 
-### Portals
+### Sessions and Portals
 
-iSCSI nodes are assessable over one or more portals. Portals can be used by initiator nodes to establish sessions with targets or to discovery targets. A particular target may be accessible by one or more portals simultaneously, and portals can be shared among targets. Portals are specified using IP addresses or DNS names in conjunction with a TCP port (iSCSI uses port 3260 by default).
+iSCSI nodes are accessible over one or more portals. Portals can be used by initiator nodes to establish sessions with targets or to discovery targets. A particular target may be accessible by one or more portals simultaneously, and portals can be shared among targets. Portals are specified using IP addresses or DNS names in conjunction with a TCP port (iSCSI uses port 3260 by default).
 
-### Discovery
+Targets may group one or more portals and denote them with a target portal group tag (TPGT). If an initiator connects to a target using a portal that is a member of one group, any additional connections established with that target during the course of the same session must utilize portals within the same group. That is, portals associated with one group may not simultaneously be used with portals from another group to access the same target.
+
