@@ -16,3 +16,4 @@ iSCSI nodes are accessible over one or more portals. Portals can be used by init
 
 Targets may group one or more portals and denote them with a target portal group tag (TPGT). If an initiator connects to a target using a portal that is a member of one group, any additional connections established with that target during the course of the same session must utilize portals within the same group. That is, portals associated with one group may not simultaneously be used with portals from another group to access the same target.
 
+An initiator may only establish one session with a particular target at any given time. The session is specified using an initiator session identifier (ISID) that are unique initiator-wide. In addition, each connection that is established to the target (using a specific portal) during a session is specified using a connection identifier (CID). The CIDs within an session uniquely describe connections. 
