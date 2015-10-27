@@ -21,7 +21,7 @@
 * [[iscsid(8)]]
 
 **Troubleshooting**
-* [[Understanding message logs]]
+* [[Message logs]]
 * [[Compatibility list]]
 
 **Implementation**
