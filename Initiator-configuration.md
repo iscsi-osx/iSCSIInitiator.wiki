@@ -21,4 +21,4 @@ iqn.2015-01.com.localhost:initiator
 		CHAP-secret <unspecified>
 ````
 
-Authentication is disabled by default and may be configured if desired (see [Authentication](Authentication)).
+Authentication is disabled by default and may be configured if desired (see [Authentication](Authentication) for more information).
