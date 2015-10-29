@@ -2,14 +2,15 @@ The following NAS products have been tested for basic operation with the initiat
 
 | NAS Product   | Version        |  Known Issues |
 | ------------- | -------------  | ------------- |
-| Lacie 2BigNAS | 3.1.7.0        |               |
+| FreeNAS       | 9.3-RELEASE    | None
+| Lacie 2BigNAS | 3.1.7.0        |           |
 
 
 The following operating systems (and specified iSCSI targets) have been tested for operation with the initiator:
 
 | Operating System   | Version   | iSCSI Target |  Known Issues |
 | ------------- | -------------  |--------| ------------- |
-| FreeBSD       | 10.2 (Release) | [ctld](https://www.freebsd.org/cgi/man.cgi?query=ctld&sektion=8)       |               |
+| FreeBSD       | 10.2 (Release) | [ctld](https://www.freebsd.org/cgi/man.cgi?query=ctld&sektion=8)  | None               |
 
 
 
