@@ -11,8 +11,8 @@ The following operating systems (and specified iSCSI targets) have been tested f
 
 | Operating System   | Version       | iSCSI Target | Compatible    | Known Issues  |
 | ------------------ | ------------- |--------------| ------------- | ------------- |
-| FreeBSD            | 10.2 (Release)| [ctld](https://www.freebsd.org/cgi/man.cgi?query=ctld&sektion=8)  | | |
-| Fedora Server      | 22 (4.0.4-301)| scsi-target-utils | | |
+| FreeBSD            | 10.2| [ctld](https://www.freebsd.org/cgi/man.cgi?query=ctld&sektion=8)  | | |
+| Fedora Server      | 22 (4.0.4)| scsi-target-utils | | |
 
 
 
