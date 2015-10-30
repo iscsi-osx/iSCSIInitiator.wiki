@@ -29,7 +29,11 @@ Logout of <iqn.2012-06.com.example:target0> successful
 
 ### Automatic Login
 
-(Coming soon)
+The iSCSI launch daemon may be configured to automatically login to specified targets upon startup (either during boot up or thereafter if the daemon is manually loaded). This is specified on a per-target basis by modifying the target's configuration after it has been discovered:
+
+`$ iscsictl modify target-config <target> -auto-login enable`
+
+If enabled, the daemon will iterate over the portals associated with the target and attempt to login to the first portal that is available.  See the [target configuration](Target configuration) page for additional target configuration options.
 
 ### Disk Access
 
@@ -53,5 +57,4 @@ Similarly:
 `$ iscsictl unmount iqn.2012-06.com.example:target0`
 
 Volumes associated with a particular target are automatically unmounted when logging out of a target. When logging into a new target that does not contain any volumes the OS X disk utility manager will prompt users to initialize the disk. Disks may be managed using standard OS X tools.
-
 
