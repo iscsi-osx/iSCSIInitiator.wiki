@@ -1,0 +1,1 @@
+© 2015 Nareg Sinenian, All rights reserved.
