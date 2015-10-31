@@ -10,10 +10,10 @@ If a specific portal is not specified, the target and all associated portals are
 
 ````
 $ iscsictl remove target iqn.2012-06.com.example:target0,192.168.1.10:3260
-The specified portal was removed
+The specified portal has been removed
 
 $ iscsictl add target iqn.2012-06.com.example:target0
-The specified target was removed
+The specified target has been removed
 ````
 
 ### Removing Dynamic Targets
