@@ -57,7 +57,7 @@ This will display a list of discovery portals, specify whether discovery is enab
 $ iscsictl add discovery-portal 192.168.1.10
 The discovery portal 192.168.1.10 has been added
 
-$ iscsictl modify discovery-config -interval 5
+$ iscsictl modify discovery-config -interval 60
 The discovery interval has been updated
 
 $ iscsictl modify discovery-config -SendTargets enable
@@ -65,7 +65,7 @@ SendTargets discovery has been enabled
 
 $ iscsictl list discovery-config
 SendTargets: enabled
-    interval 5
+    interval 60
     discovery-portals: 1
         192.168.1.10  <port 3260, interface default>
 ````
