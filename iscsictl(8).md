@@ -1,5 +1,3 @@
-------------------------------------------------------------------------
-
 ISCSICTL(8) BSD System Manager’s Manual
 
 **NAME**
@@ -8,79 +6,86 @@ ISCSICTL(8) BSD System Manager’s Manual
 
 **SYNOPSIS**
 
-**iscsictl** [**−add −target ***target ***−portal ***portal *[**−interface ***interface*]] [...]  
-**iscsictl** [**−modify −target **[**−portal ***portal*]] [...]  
-**iscsictl** [**−remove −target ***target *[**−portal ***portal*]]  
-**iscsictl** [**−login −target ***target *[**−portal ***portal*]]  
-**iscsictl** [**−logout −target ***target *[**−portal ***portal*]]  
-**iscsictl** [**−targets**]  
-**iscsictl** [**−luns**]  
-**iscsictl** [**−mount ***target*]  
-**iscsictl** [**−unmount ***target*]  
-**iscsictl** [**−probe ***target ***−portal ***portal*]  
-**iscsictl** [**−discovery −portal ***portal*]  
+**iscsictl** add target _target,portal_[**−interface **_interface_]
+
+**iscsictl** remove target _target_[, _portal_]
+
+
+**iscsictl** login _target_ [,_portal_]
+
+**iscsictl** logout _target_ [,_portal_]
+
+**iscsictl** mount _target_
+
+**iscsictl** unmount _target_
+
+
+**iscsictl** modify initiator-config
+
+**iscsictl** modify target-config _target_[,_portal_] [...]
+
+**iscsictl** modify discovery-config
+
+
+**iscsictl** list initiator-config
+
+**iscsictl** list target-config _target_
+
+**iscsictl** list discovery-config
+
+
+**iscsictl** add discovery-portal _portal_ [**−interface **_interface_]
+
+**iscsictl** remove discovery-portal _portal_
+
+
+**iscsictl** list targets
+**iscsictl** list luns
 
 **DESCRIPTION**
 
-The utility is used to configure the iSCSI initiator and manage sessions. Users may login or logout of targets after they have been defined with appropriate portals and optional authentication method, session parameters and connection parameters. Superuser access is required to modify the targets database.
+The utility is used to configure the iSCSI initiator and manage sessions. Users may login or logout of targets after they have been defined with appropriate portals and optional authentication method, session parameters and connection parameters. Unprivileged users cannot perform add, remove and modify operations.
 
 The options are as follows:
 
-**−add** Adds a target or portal to the database.  
+**add** Adds an entity to the specified database.
 
-**−modify** Modifies an existing target in the database.
+**modify** Modifies an existing entity in the specified database.
 
-**−remove** Removes a target or portal from the database.
+**remove** Removes an existing entity from the specified database.
 
-**−login** Logs into a target or connection.
+**list** Lists entities in the specified database.
 
-**−logout** Logs out of a target or connection.
+**login** Logs into a target or connection.
 
-**−targets** Lists all of the targets in the database.
+**logout** Logs out of a target or connection.
 
-**−luns** Lists any LUNs that may be active.
+**mount** Mounts all volumes associated with the specified target.
 
-**−mount** Mounts all volumes associated with the specified target.
+**unmount** Unmounts all volumes associated with the specified target.
 
-**−unmount** Unmounts all volumes associated with the specified target.
-
-**−probe** Probes the specified target and portal for authentication parameters.
-
-**−discovery** Performs iSCSI discovery using the specified portal.
-
-The *target* must be an iSCSI Qualified Name (IQN) as defined in RFC3720. The *portal* must be a valid IP address (version 4 or 6) or a valid DNS name. If a port other than 3620 is used, the *portal* can include a port number (e.g., \<address:port\>). The *interface* when specified must be a valid network interface (i.e., as listed by ifconfig). Otherwise the first available interface that supports the specified protocol is automatically used.
+The _target_ must be an iSCSI Qualified Name (IQN) as defined in RFC3720\. The _portal_ must be a valid IP address (version 4 or 6) or a valid DNS name. If a port other than 3620 is used, the _portal_ can include a port number (e.g., <address:port>). The _interface_ when specified must be a valid network interface (i.e., as listed by ifconfig). Otherwise the first available interface that supports the specified protocol is automatically used.
 
 If multiple connections are to be used with a single target, it is important to indicate the interfaces to be used in order to prevent conflicts.
 
-If the *portal* is omitted where optional, the command acts on all portals. For example, when logging into or out of a target, a specific portal can be used otherwise the initiator will login to or logout of all portals. Similarly, if a *portal* is specified for a remove operation, only that portal is removed from the database. If omitted, the target including all portals are removed.
+If the _portal_ is omitted where optional, the command acts on all portals. For example, when logging into or out of a target, a specific portal can be used otherwise the initiator will login to or logout of all portals. Similarly, if a _portal_ is specified for a remove operation, only that portal is removed from the database. If omitted, the target including all portals are removed.
 
-**FILES**
+**FILES**  
+/Library/Preferences/com.github.iscsi-osx.iSCSIInitiator.plist
 
- /Library/Preferences/com.github.iscsi-osx.iSCSIInitiator.plist
-
-Initiator configuration and targets database file. Stores the initiator name and alias, a list of defined targets, their associated portals, authentication parameters, session-wide and connection-wide options, and a list of discovered targets and portals. Superuser access is required to edit this file.
+Initiator, targets and discovery configuration file. Stores the initiator name and alias, a list of defined targets, their associated portals, authentication parameters, session-wide and connection-wide options, discovery portals and settings and a list of discovered targets. Superuser access is required to edit this file.
 
 **EXAMPLES**
 
-Add a target to the database with a single portal that uses interface en0:
+iscsictl add target iqn.2015-01.com.example:target,192.168.1.100:3260 -interface en0
 
-    sudo iscsictl -add -target iqn.2015-01.com.example:target -portal 192.168.1.100:3260 -interface en0
+iscsictl add target iqn.2015-01.com.example:target,192.168.1.101:3260 -interface en1
 
-Add a second portal to the existing target that uses interface en1:
+iscsictl login iqn.2015-01.com.example:target,192.168.1.1.100
 
-    sudo iscsictl -add -target iqn.2015-01.com.example:target -portal 192.168.1.101:3260 -interface en1
+iscsictl logout target iqn.2015-01.com.example:target
 
-Login to the target using a particular portal:
-
-    iscsictl -login -target iqn.2015-01.com.example:target -portal 192.168.1.1.100
-
-Logout of the target:
-
-    iscsictl -logout -target iqn.2015-01.com.example:target
-
-Modify the first portal to use the interface en2:
-
-    sudo iscsictl -modify -target iqn.2015-01.com.example:target -portal 192.168.1.1.100:3260 -interface en2
+iscsictl modify target iqn.2015-01.com.example:target,192.168.1.1.100:3260 -interface en2
 
 **SEE ALSO**
 
@@ -90,6 +95,7 @@ Modify the first portal to use the interface en2:
 
 Nareg Sinenian ⟨nareg@alum.mit.edu⟩
 
-Mac OS X May 12, 2015 Mac OS X
+Mac OS X November 1, 2015 Mac OS X
 
-------------------------------------------------------------------------
+* * *
+
