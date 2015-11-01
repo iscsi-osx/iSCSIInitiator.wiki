@@ -24,6 +24,6 @@ This file contains configuration information that is used by launchctl(1) to loa
 
 Nareg Sinenian ⟨nareg@alum.mit.edu⟩
 
-Mac OS X May 12, 2015 Mac OS X
+Mac OS X November 1, 2015 Mac OS X
 
 ------------------------------------------------------------------------
