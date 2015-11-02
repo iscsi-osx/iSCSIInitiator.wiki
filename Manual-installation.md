@@ -1,1 +1,0 @@
-The scripts `install.sh` and `uninstall.sh` are provided for testing purposes.  These scripts copy and load the kernel extension, launch daemon, command-line tool and associated files to the proper locations.  The scrip then loads the kernel extension and daemon, after which the command-line utility `iscsictl` can be used to add targets and login to them.  
