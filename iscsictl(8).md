@@ -6,40 +6,26 @@ ISCSICTL(8) BSD System Manager’s Manual
 
 **SYNOPSIS**
 
-**iscsictl** add target _target,portal_ [**−interface **_interface_]
-
+**iscsictl** add target _target,portal_ [**−interface **_interface_]  
 **iscsictl** remove target _target_[,_portal_]
 
-
-**iscsictl** login _target_[,_portal_]
-
-**iscsictl** logout _target_[,_portal_]
-
-**iscsictl** mount _target_
-
+**iscsictl** login _target_[,_portal_]  
+**iscsictl** logout _target_[,_portal_]  
+**iscsictl** mount _target_  
 **iscsictl** unmount _target_
 
-
-**iscsictl** modify initiator-config
-
-**iscsictl** modify target-config _target_[,_portal_] [...]
-
+**iscsictl** modify initiator-config  
+**iscsictl** modify target-config _target_[,_portal_] [...]  
 **iscsictl** modify discovery-config
 
-
-**iscsictl** list initiator-config
-
-**iscsictl** list target-config _target_
-
+**iscsictl** list initiator-config  
+**iscsictl** list target-config _target_  
 **iscsictl** list discovery-config
 
-
-**iscsictl** add discovery-portal _portal_ [**−interface **_interface_]
-
+**iscsictl** add discovery-portal _portal_ [**−interface **_interface_]  
 **iscsictl** remove discovery-portal _portal_
 
-
-**iscsictl** list targets
+**iscsictl** list targets  
 **iscsictl** list luns
 
 **DESCRIPTION**
