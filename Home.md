@@ -1,12 +1,12 @@
-# Overview
+### Overview
 
-The iSCSI initiator consists of a kernel extension (`iSCSIInitiator.kext`), a user-space daemon (`iscsid`) and a command-line utility (`iscsictl`).  
+iSCSI initiator is a software initiator for OS X. It allows machines running OS X to connect to iSCSI targets. It automatically detects and mounts logical units on which users can then create and mount volumes. For more information about the iSCSI standard, see IETF [RFC3720](https://www.ietf.org/rfc/rfc3720.txt).
 
+### Quick Start 
 
-# Usage
-
-Once the kernel extension and daemon have been loaded, the command-line utility `iscsictl` can be used to manage iSCSI functions.  The utility operates on a property list that keeps track of defined targets and communicates with the daemon to manage iSCSI sessions.
-
-See the [iscsictl(8)](iscsictl(8)) man page for more information.
+| Usage | Installation | Compatibility |
+|:--------:|:-------------:|:---------------:|
+| [iscsictl(8)](iscsictl(8)) | [Using Sources](Installation from sources) |[Compatibility List](Compatibility list)| 
+| Read the UNIX man page for a full list of commands, or select a topic from the Getting Started in the side bar for guides on performing specific tasks | Instructions for building and installing the initiator    | Check whether you iSCSI target or OS is supported |
 
 
