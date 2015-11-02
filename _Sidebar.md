@@ -5,7 +5,7 @@
 
 **Installation**
 * [[Package installer]]
-* [[Manual installation]]
+* [[Installation from sources]]
 
 **Getting Started**
 
