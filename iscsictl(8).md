@@ -14,7 +14,7 @@ ISCSICTL(8) BSD System Manager’s Manual
 **iscsictl** mount _target_  
 **iscsictl** unmount _target_
 
-**iscsictl** modify initiator-config [...] 
+**iscsictl** modify initiator-config [...]   
 **iscsictl** modify target-config _target_[,_portal_] [...]  
 **iscsictl** modify discovery-config [...]
 
