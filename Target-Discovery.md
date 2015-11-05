@@ -44,7 +44,7 @@ In addition, the discovery scan interval may be modified if desired. This interv
 
 `$ iscsictl modify discovery-config -interval <interval>`
 
-An `<interval>` value of 0 indicates that the daemon will not scan discovery portals for the addition or removal of targets (existing targets will not be removed). The discovery configuration may be listed using: 
+The discovery configuration may be listed using: 
 
 `$ iscsictl list discovery-config`
 
