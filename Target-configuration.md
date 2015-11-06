@@ -33,11 +33,11 @@ Finally, the defined portals are shown for the target, including the address, th
 
 The target configuration can be modified using the `modify` command in conjunction with `target-config`:
 
-`$ iscsictl modify target-config <target> [...]`
+`$ sudo iscsictl modify target-config <target> [...]`
 
 The parameters `[...]` to be changed are the names of the configurable parameters that are listed in the target configuration listing. For example, the following command will enable auto-login:
 
-    $ iscsictl modify target-config iqn.2012-06.com.example:target0 -auto-login enable
+    $ sudo iscsictl modify target-config iqn.2012-06.com.example:target0 -auto-login enable
 
 The parameters are case insensitive and a full list of parameters and their allowed values are shown in the table below:
 
