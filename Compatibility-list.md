@@ -9,7 +9,7 @@ The following NAS products have been tested for basic operation with the initiat
 
 The following operating systems (and specified iSCSI targets) have been tested for operation with the initiator:
 
-| Operating System   | Version       | iSCSI Target | Compatible    | Known Issues  |
+| OS   | Version       | iSCSI Target | Compatible    | Known Issues  |
 | ------------------ | ------------- |--------------| ------------- | ------------- |
 | FreeBSD            | 10.2| [ctld](https://www.freebsd.org/cgi/man.cgi?query=ctld&sektion=8)  | | |
 | Fedora Server      | 22| tgt (scsi-target-utils) | | |
