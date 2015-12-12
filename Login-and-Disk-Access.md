@@ -48,12 +48,6 @@ iqn.2012-06.com.example:target0  <id 0, FREEBSD (CTLDISK)>
 
 The target identifier is specified next to the target IQN along with descriptive information regarding the target. Each logical unit is also listed along with its SCSI peripheral device type (e.g., 0x00 for block device) and descriptive information regarding the unit. Finally, the disk(s) associated with each logical unit (e.g., /dev/disk5 for LUN 0) and their capacities are indicated.
 
-OS X will automatically mount any volume(s) associated with the logical unit upon login. However, it may be desirable to mount or unmount all volumes associated with a given target:
-
-`$ iscsictl mount iqn.2012-06.com.example:target0`
-
-Similarly:
-
-`$ iscsictl unmount iqn.2012-06.com.example:target0`
+OS X will automatically mount any volume(s) associated with the logical unit upon login. 
 
 Volumes associated with a particular target are automatically unmounted when logging out of a target. When logging into a new target that does not contain any volumes the OS X disk utility manager will prompt users to initialize the disk. Disks may be managed using standard OS X tools.
