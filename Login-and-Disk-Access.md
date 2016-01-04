@@ -15,16 +15,14 @@ As in the case of login, the `<portal>` is optional. If omitted, the initiator w
 
 ````
 $ iscsictl login iqn.2012-06.com.example:target0
-Login to <iqn.2012-06.com.example:target0> successful
+Attached iqn.2012-06.com.example:target0 <scsi domain 0, target 0>
+	SEAGATE iSCSI Storage 4.0
+	Serial Number f9cf449a-6e7d-4447-9ec5-78d5a65e9010
+	lun 0: type 0x00 (Block device)
 
 $ iscsictl logout iqn.2012-06.com.example:target0
-Logout of <iqn.2012-06.com.example:target0> successful
+Detached iqn.2012-06.com.example:target0
 
-$ iscsictl login iqn.2012-06.com.example:target0,192.168.56.2
-Login to <iqn.2012-06.com.example:target0,192.168.56.2:3260 interface default> successful
-
-$ iscsictl logout iqn.2012-06.com.example:target0
-Logout of <iqn.2012-06.com.example:target0> successful
 ````
 
 ### Automatic Login
@@ -41,9 +39,11 @@ The logical units and disks associated with target can be listed for targets wit
 
 ````
 $ iscsictl list luns
-iqn.2012-06.com.example:target0  <id 0, FREEBSD (CTLDISK)>
-	LUN 0  <type 0x00, FREEBSD (CTLDISK)>
-		disk5  <capacity 4.29 GB>
+iqn.2012-06.com.example:target0 <scsi domain 0, target 0>
+	SEAGATE iSCSI Storage 4.0
+	Serial Number f9cf449a-6e7d-4447-9ec5-78d5a65e9010
+	lun 0: type 0x00 (Block device)
+		disk2: 2 GB (3906272 512 byte blocks)
 ````
 
 The target identifier is specified next to the target IQN along with descriptive information regarding the target. Each logical unit is also listed along with its SCSI peripheral device type (e.g., 0x00 for block device) and descriptive information regarding the unit. Finally, the disk(s) associated with each logical unit (e.g., /dev/disk5 for LUN 0) and their capacities are indicated.
