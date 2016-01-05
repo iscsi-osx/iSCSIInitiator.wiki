@@ -4,7 +4,8 @@ The following NAS products have been tested for basic operation with the initiat
 | ------------- | -------------- | ------------- | ------------ |
 | FreeNAS       | 9.3-RELEASE    | Yes           |              |
 | Lacie 2BigNAS | 3.1.7.0        | Yes           |              |
-| Lacie 2BigNAS | 4.x            | Yes            |              |
+| Lacie 2BigNAS | 4.x            | Yes           |              |
+| Netgear ReadyNAS | 6.2 (OS)    | Yes           |              |
 
 
 The following operating systems (and specified iSCSI targets) have been tested for operation with the initiator:
@@ -13,7 +14,7 @@ The following operating systems (and specified iSCSI targets) have been tested f
 | ------------------ | ------------- |--------------| ------------- | ------------- |
 | FreeBSD            | 10.2| [ctld](https://www.freebsd.org/cgi/man.cgi?query=ctld&sektion=8)  | Yes | |
 | Fedora Server      | 22| tgt (scsi-target-utils) | Yes | |
-| Solaris       | 11             | COMSTAR               |             |
+| Solaris       | 11.2           | COMSTAR               |  Yes           |
 
 
 
