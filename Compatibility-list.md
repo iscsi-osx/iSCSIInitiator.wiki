@@ -1,4 +1,4 @@
-The following NAS products have been tested for basic operation with the initiator. Known issues when used with these products is also indicated where applicable:
+The following NAS products have been tested for basic operation with the initiator. Known issues when used with these products are also indicated where applicable:
 
 | NAS Product   | Version        |  Compatible   | Known Issues |
 | ------------- | -------------- | ------------- | ------------ |
