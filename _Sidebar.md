@@ -23,8 +23,3 @@
 **Troubleshooting**
 * [[Message logs]]
 * [[Compatibility list]]
-
-**Implementation**
-* [[Kernel extension]]
-* [[Launch daemon]]
-* [[User interface]]
