@@ -22,6 +22,8 @@ The authentication method in use by the initiator can be verified by showing the
 
 `$ iscsictl list initiator-config`
 
+Note that initiator authentication may not be utilized by the target even if it is enabled. It merely gives the target the option of using authentication if it so desires.
+
 ### Mutual CHAP
 
 Once CHAP is enabled for initiator authentication, mutual CHAP may be used so that the initiator can authenticate a given target. As in the case of simple CHAP authentication, the CHAP user can be specified for a particular target using the following command:
@@ -39,3 +41,5 @@ Once the user and secret have been set, mutual authentication can be enabled usi
 Mutual CHAP will only be used if CHAP is also used for initiator authentication as described in the preceding section. The authentication method in use can be verified by showing the target configuration:
 
 `$ iscsictl list target-config <target>`
+
+Note that unlike initiator authentication, mutual CHAP authentication implies that the initiator must authenticate the target. If the target refuses then the initiator will terminate the session.
