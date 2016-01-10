@@ -1,7 +1,6 @@
 **Introduction**
 
 * [[iSCSI overview ]]
-* [[Initiator features]]
 
 **Installation**
 * [[Package installer]]
