@@ -1,4 +1,4 @@
-Authentication may be configured for either the initiator or both the target and initiator.
+Authentication may be configured for either the initiator or both the target and initiator. Currently, the only supported authentication method is CHAP (including mutual CHAP).
 
 ### CHAP Authentication
 
