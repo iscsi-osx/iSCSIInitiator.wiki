@@ -48,5 +48,5 @@ The parameters are case insensitive and a full list of parameters and their allo
 | ErrorRecoveryLevel | 0, 1, or 2        |                                  |
 | HeaderDigest       | none or crc32c    |                                  |
 | DataDigest         | none or crc32c    |                                  |
-| CHAP-name          | <string>          | See authentication               |
-| CHAP-secret        | <string>          | See authentication               |
+| CHAP-name          | <string>          | See [authentication](Authentication)               |
+| CHAP-secret        | <string>          | See [authentication](Authentication)               |
