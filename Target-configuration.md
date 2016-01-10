@@ -35,18 +35,39 @@ The target configuration can be modified using the `modify` command in conjuncti
 
 `$ sudo iscsictl modify target-config <target> [...]`
 
-The parameters `[...]` to be changed are the names of the configurable parameters that are listed in the target configuration listing. For example, the following command will enable auto-login:
+The parameters `[...]` to be changed are the names of the configurable parameters that are listed in the target configuration listing, which are described in detail below
 
-    $ sudo iscsictl modify target-config iqn.2012-06.com.example:target0 -auto-login enable
+#### Auto Login
 
-The parameters are case insensitive and a full list of parameters and their allowed values are shown in the table below:
+The initiator can automatically login to one or more targets upon startup. This feature can be enabled for a particular target using:
 
-| Parameter          | Values            | Comments                         |
-|--------------------|-------------------|----------------------------------|
-| auto-login         | enable or disable |                                  |
-| MaxConnections     | 1                 | Only single connection supported |
-| ErrorRecoveryLevel | 0, 1, or 2        |                                  |
-| HeaderDigest       | none or crc32c    |                                  |
-| DataDigest         | none or crc32c    |                                  |
-| CHAP-name          | <string>          | See [authentication](Authentication)               |
-| CHAP-secret        | <string>          | See [authentication](Authentication)               |
+`$ sudo iscsictl modify target-config <target> -auto-login enable`
+
+The feature can be similarly disabled by specifying `disable` instead of `enable`.
+
+#### Maximum Connections
+
+The initiator can connect to a particular target using more than one connection for increased speed and reliability. This flag specifies the maximum number of connections that are allowed by the initiator for a specific target and may be set using:
+
+`$ sudo iscsictl modify target-config <target> -MaxConnections <value>`
+
+The target will have its own internal limit, and the actual limit will be negotiated with the target during the login phase. At the moment, the initiator supports only a single connection per target.
+
+#### Error Recovery Level
+
+The initiator's error recovery level can be set on a per-target basis using the following command:
+
+`$ sudo iscsictl modify target-config <target> -ErrorRecoveryLevel <value>`
+
+The only currently supported value is `0`. Error recovery levels `1` and `2` specified in RFC3720 will be implemented in a future release.
+
+#### Digest
+
+The initiator supports both header and data digests that may be set independently on a per-target basis. Once set, the initiator will attempt to use digest for all subsequent connections to the target. The header digest can be set using:
+
+`$ sudo iscsictl modify target-config <target> -HeaderDigest <value>`
+
+Supported digest values are `none` or `crc32c`. The data digest may be similarly set using:
+
+`$ sudo iscsictl modify target-config <target> -DataDigest <value>`
+
