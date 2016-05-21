@@ -14,6 +14,7 @@
 * [[Target configuration]]
 * [[Authentication]]
 * [[Removing targets]]
+* [[Managing User Rights]]
 
 **Man pages**
 * [[iscsictl(8)]]
