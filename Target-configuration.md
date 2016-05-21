@@ -33,7 +33,7 @@ Finally, the defined portals are shown for the target, including the address, th
 
 The target configuration can be modified using the `modify` command in conjunction with `target-config`:
 
-`$ sudo iscsictl modify target-config <target> [...]`
+`$ iscsictl modify target-config <target> [...]`
 
 The parameters `[...]` to be changed are the names of the configurable parameters that are listed in the target configuration listing, which are described in detail below
 
@@ -41,7 +41,7 @@ The parameters `[...]` to be changed are the names of the configurable parameter
 
 The initiator can automatically login to one or more targets upon startup. This feature can be enabled for a particular target using:
 
-`$ sudo iscsictl modify target-config <target> -auto-login enable`
+`$ iscsictl modify target-config <target> -auto-login enable`
 
 The feature can be similarly disabled by specifying `disable` instead of `enable`.
 
@@ -49,7 +49,7 @@ The feature can be similarly disabled by specifying `disable` instead of `enable
 
 The initiator can connect to a particular target using more than one connection for increased speed and reliability. This flag specifies the maximum number of connections that are allowed by the initiator for a specific target and may be set using:
 
-`$ sudo iscsictl modify target-config <target> -MaxConnections <value>`
+`$ iscsictl modify target-config <target> -MaxConnections <value>`
 
 The target will have its own internal limit, and the actual limit will be negotiated with the target during the login phase. At the moment, the initiator supports only a single connection per target.
 
@@ -57,7 +57,7 @@ The target will have its own internal limit, and the actual limit will be negoti
 
 The initiator's error recovery level can be set on a per-target basis using the following command:
 
-`$ sudo iscsictl modify target-config <target> -ErrorRecoveryLevel <value>`
+`$ iscsictl modify target-config <target> -ErrorRecoveryLevel <value>`
 
 The only currently supported value is `0`. Error recovery levels `1` and `2` specified in RFC3720 will be implemented in a future release.
 
@@ -65,9 +65,9 @@ The only currently supported value is `0`. Error recovery levels `1` and `2` spe
 
 The initiator supports both header and data digests that may be set independently on a per-target basis. Once set, the initiator will attempt to use digest for all subsequent connections to the target. The header digest can be set using:
 
-`$ sudo iscsictl modify target-config <target> -HeaderDigest <value>`
+`$ iscsictl modify target-config <target> -HeaderDigest <value>`
 
 Supported digest values are `none` or `crc32c`. The data digest may be similarly set using:
 
-`$ sudo iscsictl modify target-config <target> -DataDigest <value>`
+`$ iscsictl modify target-config <target> -DataDigest <value>`
 
