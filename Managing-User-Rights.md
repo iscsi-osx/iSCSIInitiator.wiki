@@ -16,5 +16,5 @@ This will cause an authorization dialog to appear if a user then tries to modify
 
     $ security authorizationdb write com.github.iscsi-osx.iSCSIInitiator.modify-config allow
 
-Here we have used `authenticate-admin` and `allow` as two examples. Consult OS X documentation for additional options. 
+Here we have used the `authenticate-admin` and `allow` rules as two examples. Consult OS X documentation for additional options. 
 
