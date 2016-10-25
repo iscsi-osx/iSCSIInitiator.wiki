@@ -1,6 +1,6 @@
 ### iSCSI Daemon
 
-The OS X Launch Daemon logs error messages to the Apple System Logger (ASL). The contents of the apple system logger may be accessed by using the desktop Console application. Messages consist of notification messages (e.g., logging into or out of a target) alongside error and warning messages (e.g., login failures, corrupt iSCSI configuration file, etc.).
+The macOS Launch Daemon logs error messages to the Apple System Logger (ASL). The contents of the apple system logger may be accessed by using the desktop Console application. Messages consist of notification messages (e.g., logging into or out of a target) alongside error and warning messages (e.g., login failures, corrupt iSCSI configuration file, etc.).
 
 ### Kernel Extension
 
