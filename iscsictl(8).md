@@ -6,7 +6,7 @@ ISCSICTL(8) BSD System Manager’s Manual
 
 **SYNOPSIS**
 
-**iscsictl** add target _target,portal_ [**−interface **_interface_]  
+**iscsictl** add target _target,portal_ [−interface _interface_]  
 **iscsictl** remove target _target_[,_portal_]
 
 **iscsictl** login _target_[,_portal_]  
@@ -20,7 +20,7 @@ ISCSICTL(8) BSD System Manager’s Manual
 **iscsictl** list target-config _target_  
 **iscsictl** list discovery-config
 
-**iscsictl** add discovery-portal _portal_ [**−interface **_interface_]  
+**iscsictl** add discovery-portal _portal_ [−interface _interface_]  
 **iscsictl** remove discovery-portal _portal_
 
 **iscsictl** list targets  
