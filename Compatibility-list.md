@@ -6,7 +6,7 @@ The following NAS products have been tested for basic operation with the initiat
 | Lacie 2BigNAS | 3.1.7.0        | Yes           |              |
 | Lacie 2BigNAS | 4.x            | Yes           |              |
 | Netgear ReadyNAS 104 | 6.2  | Yes           |              |
-| Synology | DS215/216/1511  | No           |  LIO command timeout          |
+| Synology | DS215/216/1511  | No           |            |
 
 
 The following operating systems (and specified iSCSI targets) have been tested for operation with the initiator:
