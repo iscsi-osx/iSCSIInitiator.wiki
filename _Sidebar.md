@@ -22,4 +22,3 @@
 
 **Troubleshooting**
 * [[Message logs]]
-* [[Compatibility list]]
