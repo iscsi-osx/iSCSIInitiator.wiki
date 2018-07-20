@@ -1,1 +1,1 @@
-© 2015-2016 Nareg Sinenian, All rights reserved.
+© 2015-2018 Nareg Sinenian, All rights reserved.
